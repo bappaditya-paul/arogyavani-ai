@@ -1,0 +1,296 @@
+Doctor Name,Specialty,Address,Rating,City,IsOpen,Latitude,Longitude
+Dr. A. B. Roy,Surgeon,Agartala,4.1,agartala,True,23.837077071938314,91.28886721684505
+Dr. A. D. Paul,Medicine Specialist,Agartala,4.4,agartala,True,23.812500430208907,91.28390747675923
+Dr. A. G. Das,Medicine Specialist,Agartala,4.4,agartala,True,23.822501172734764,91.26718678798433
+Dr. A. K. Bhowmik,Physician,Agartala,4.1,agartala,True,23.82042842952595,91.26980975440296
+Dr. A. K. Chakma,Ophthalmologist,Agartala,4.9,agartala,True,23.840958848566558,91.30212425573201
+Dr. A. K. Das,Medicine Specialist,Agartala,4.4,agartala,True,23.838567979496915,91.3029571428624
+Dr. A. L. Das,Medicine Specialist,Agartala,4.4,agartala,True,23.847187182708193,91.28862361156823
+Dr. A. L. Paul,Medicine Specialist,Agartala,4.4,agartala,True,23.814977553305177,91.30018380079544
+Dr. A. M. Bhowmik,Medicine Specialist,Agartala,4.4,agartala,True,23.82837687278741,91.29010038265959
+Dr. A. P. Paul,Physician,Agartala,4.3,agartala,True,23.812691888777522,91.2727237514227
+Dr. A. R. Bhowmik,Medicine Specialist,Agartala,4.4,agartala,True,23.82024551899214,91.27189782077129
+Dr. A. R. Das,Pediatrician,Agartala,4.3,agartala,True,23.831714211524133,91.2791303339972
+Dr. A. S. Paul,Medicine Specialist,Agartala,4.4,agartala,True,23.812561438787352,91.3027592595497
+Dr. A. V. Paul,Medicine Specialist,Agartala,4.4,agartala,True,23.819453506027465,91.29864489219553
+Dr. Abhik Sil,Laparoscopic Expert,"Math Chowmuhani, Agartala",4.9,agartala,True,23.83749537751118,91.30122810328004
+Dr. Abirlal Sen,General Clinic,"Battala, Agartala",5.0,agartala,True,23.833297659224126,91.30275698546106
+Dr. Achintya Pal,Medicine Specialist,"Paradise Chowmuhani, Agartala",4.6,agartala,True,23.820317624881625,91.27520306153359
+Dr. Ajay Saha,Laparoscopic Specialist,"Ganaraj Chowmuhani, Agartala",4.4,agartala,True,23.835070627355034,91.27678118956892
+Dr. AK Chakma,Ophthalmologist,"Vinayaka Eye Care, Agartala",4.9,agartala,True,23.84387721826711,91.27091174486686
+Dr. AK Das,Ayurveda,"Math Chowmuhani, Agartala",5.0,agartala,True,23.81175995038712,91.29800464967485
+Dr. Akash Chakma,Internal Medicine,"ILS Hospitals, Agartala",4.8,agartala,True,23.84373277007331,91.30216538805804
+Dr. Aman Debbarma,Spine & Orthopaedic Surgeon,"Dim Sagar, Rathore Bhawan",5.0,agartala,True,23.839425575799527,91.28305509559328
+Dr. Aman Medical,General Physician,Agartala,5.0,agartala,True,23.825110020660716,91.29162646040602
+Dr. Amit Kr Singh,Laparoscopic & Gastro Surgeon,"Buddha Mandir, Jeevandeep",4.9,agartala,True,23.81771917999247,91.27298213353329
+Dr. Amit Sen,Ophthalmologist,Agartala,4.5,agartala,True,23.849788522888268,91.30399524062774
+Dr. Amlan Debbarma,ENT & Cancer Specialist,"Colonel Chowmuhani, Agartala",4.9,agartala,True,23.824963781804502,91.3013842278488
+Dr. Amrita Roy,Homeopath,"Durga Chowmohany, Agartala",4.9,agartala,True,23.815209833735203,91.30584824131724
+Dr. Animesh Debbarma,Surgeon,"Ramnagar, Agartala",4.8,agartala,True,23.815368655073335,91.29923086879762
+Dr. Anindita Debbarma,Gynecologist,"RMS Chowmohani, Agartala",4.6,agartala,True,23.845399774653895,91.30205664818654
+Dr. Anindya Sundar Trivedi,Endocrinologist,"Office Lane, Agartala",4.9,agartala,True,23.835649041254673,91.26779145447593
+Dr. Anirban Bhowmik,Diabetes Care,"Ronaldsay Rd, Agartala",4.4,agartala,True,23.843785130930975,91.2962625788702
+Dr. Anirban Roy,Psychiatrist,"Healthy Planet, Agartala",5.0,agartala,True,23.840689271467753,91.28008741871786
+Dr. Anirban Saha,Medicine Specialist,"Alive Clinic, Assam-Agartala Rd",4.9,agartala,True,23.832949123658185,91.30403263544193
+Dr. Anjali Gope,Gynecologist,"Mantribari Road, Agartala",4.6,agartala,True,23.850424630559175,91.29888940555749
+Dr. Anup Kumar Tiwari,General Physician,Agartala,4.5,agartala,True,23.826641375088332,91.30136256113501
+Dr. Apurbayan Biswas,Eye Doctor,Agartala,4.6,agartala,True,23.83358162525093,91.29922997266297
+Dr. Arijit Chatterjee,ENT Clinic,"Jail Ashram Rd, Agartala",5.0,agartala,True,23.84467618657012,91.27747222838377
+Dr. Arindam Das,Medicine Specialist / Diabetologist,"SAI Medical Hall, Jail Ashram Rd",5.0,agartala,True,23.836240790094568,91.29829498036541
+Dr. Arindam Datta,Clinic Doctor,"Pragati Rd, Agartala",4.1,agartala,True,23.845968276012428,91.27112382505612
+Dr. Arindam Mallik,Consultant Gynecologist,Agartala,4.6,agartala,True,23.83459408581027,91.30168667131625
+Dr. Arnab Gope,General Physician,Agartala,4.5,agartala,True,23.839682873448595,91.30114373005351
+Dr. Arnab Majumder,Dermatologist,"Colonel Chowmuhani, Agartala",4.8,agartala,True,23.813332975346224,91.27569734870183
+Dr. Aroop Roy Burman,General Physician,"Pragati Rd, Agartala",5.0,agartala,True,23.82061593102606,91.29946346422388
+Dr. Arpan Mitra,Neuro Specialist,"AGMC Hospital, Agartala",5.0,agartala,True,23.823075518544083,91.28521212938716
+Dr. Arunabha Dasgupta,Medicine Specialist,Agartala,4.5,agartala,True,23.814691679076944,91.27900763469354
+Dr. Arup Deb,Cardiac Specialist,"Cardio Care, Agartala",4.8,agartala,True,23.82081163545444,91.2986138199661
+Dr. Ashim Roy,Orthopedist,Agartala,4.6,agartala,True,23.81554005717639,91.2759038194963
+Dr. Ashish Gupta,Orthopedist,"ILS Hospitals, Agartala",4.8,agartala,True,23.8226189441244,91.26774657738805
+Dr. Ashoke Majumder,Gynecologist,"Dhaleswar, Agartala",4.7,agartala,True,23.836927377770575,91.2745251915331
+Dr. Ashutosh Datta,Child Specialist,Agartala,4.9,agartala,True,23.826093287158802,91.2799304780479
+Dr. Asif Homeopath,Homeopath,Agartala,5.0,agartala,True,23.826307238684674,91.3013741176812
+Dr. Avik Chakraborty,MD Medicine,Agartala,4.7,agartala,True,23.81988028123086,91.30547556416194
+Dr. Avinandan Chakraborty,General Practice,"Dashamighat Rd, Agartala",5.0,agartala,True,23.82217911288196,91.27796499970887
+Dr. B. C. Paul,Medicine Specialist,"Dhaleswar, Agartala",4.4,agartala,True,23.848966183508498,91.29245926954431
+Dr. B. D. Debbarma,Medicine Specialist,Agartala,4.4,agartala,True,23.837421415409864,91.2827871353744
+Dr. B. K. Majumder,General Physician,Agartala,4.2,agartala,True,23.835865240226678,91.30604598748793
+Dr. B. R. Debbarma,Pediatrician,"Kunjaban, Agartala",4.4,agartala,True,23.818345545927922,91.28824862929915
+Dr. B.K Sindhu,Obs & Gynaecologist,Agartala,4.9,agartala,True,23.84066507191801,91.304369485613
+Dr. B.L. Majumder,Medicine Specialist,Agartala,4.6,agartala,True,23.818036099750476,91.27141367007405
+Dr. Bappaditta Som,Gynecology Specialist,Agartala,4.5,agartala,True,23.826678217670306,91.3056160244409
+Dr. Barnali Das,Gynecologist,"Haradhan Sangha, Agartala",4.4,agartala,True,23.85108093402546,91.2739427126469
+Dr. Bibhu Ranjan Das,Medicine Doctor,"IGM Hospital, Agartala",4.5,agartala,True,23.83709999039416,91.30530137263047
+Dr. Bijoy Kumar Das,Pediatrician,"ILS Hospitals, Agartala",4.8,agartala,True,23.833777989750985,91.27741865450092
+Dr. Bijoyaditya Dutta,General Physician,Agartala,4.5,agartala,True,23.838884570039593,91.27113610188859
+Dr. Bikash Roy,Child Physician,"Colonel Mahim Thakur Sarani, Agartala",4.7,agartala,True,23.84521407680759,91.28418255034259
+Dr. Biplab Das,Internal Medicine,"Colonel Chowmuhani, Agartala",4.6,agartala,True,23.84253999646185,91.29594180242611
+Dr. Birata Debbarma,Medicine Doctor,"Advisor Chowmuhani, Agartala",4.1,agartala,True,23.820661922878564,91.2793470925678
+Dr. Biswajit Bhowmik,Chest Physician,"Radhanagar, Agartala",4.4,agartala,True,23.81278400975616,91.29104835413224
+Dr. Biswajit Majumder,Nephrologist,Agartala,4.8,agartala,True,23.82411812192236,91.28725692238677
+Dr. Biswajit Paul,Medicine Specialist,"Dhaleswar, Agartala",4.8,agartala,True,23.822209635039027,91.28220781733378
+Dr. Bithika Jamatia,Medicine Specialist,"IGM Hospital, Agartala",4.6,agartala,True,23.81993931374345,91.28986352173986
+Dr. Chandan Tripura,Doctor,Agartala,4.7,agartala,True,23.8492163885734,91.27698890024554
+Dr. Chayan Bhattacharjee,Cardio & Diabetes Specialist,Agartala,4.9,agartala,True,23.846554705058907,91.29515141135337
+Dr. Chiranjit Gope,Child Specialist,"Mantribari Road, Agartala",4.9,agartala,True,23.824087115231936,91.26686765112875
+Dr. D. R. Majumder,Internal Medicine,"Advisor Chowmuhani, Agartala",4.2,agartala,True,23.837717546611792,91.30382300661996
+Dr. Debaprasad Chakrabarti,Medicine Specialist,"Ramnagar Rd, Agartala",4.2,agartala,True,23.827325276042426,91.28833807988372
+Dr. Debasish Das,Gynecology,Agartala,4.5,agartala,True,23.84808190358962,91.29557719996579
+Dr. Debasish Ray,Child Specialist,"Netaji Chowmuhani, Agartala",4.6,agartala,True,23.829854074103494,91.29647800311358
+Dr. Debasish Sharma Roy,Homeopath,Lake Agartala,4.2,agartala,True,23.82209520665992,91.29362514017733
+Dr. Debdulal Das,Consultant Gynecologist,Agartala,4.3,agartala,True,23.82136510030776,91.28136885887125
+Dr. Debiprasad Chakrabarti,General Physician,"Ramnagar Rd, Agartala",4.2,agartala,True,23.833954725366524,91.26959895244505
+Dr. Dilip Purohit,Dentist,"Aesthetica Dental Clinic, Agartala",5.0,agartala,True,23.822009664340914,91.29336950739645
+Dr. Dimbeswar Das,General Physician,"ILS Hospitals, Agartala",4.8,agartala,True,23.83488343960894,91.2800080014417
+Dr. Dipak Choudhury,Medicine Specialist,Agartala,4.2,agartala,True,23.847412915344098,91.27935662580234
+Dr. Dipankar Das,General Practice,"Nabadiganta Lane, Agartala",4.8,agartala,True,23.827476020205616,91.30072061118025
+Dr. Dipankar Debnath,Gynecologist,"IGM Hospital, Agartala",4.7,agartala,True,23.82027283036629,91.29559017052055
+Dr. Dipankar Dey,Chest Doctor,"ILS Hospitals, Agartala",4.8,agartala,True,23.8514015042598,91.27881289072845
+Dr. Dipankar Prakas Bhaumik,Internal Medicine,"Ker Chowmuhani, Agartala",4.5,agartala,True,23.831881051747057,91.27917138648834
+Dr. Diptanu Deb,Gastro Surgeon,"Post Office Chowmuhani, Agartala",4.9,agartala,True,23.81513637648695,91.28313571634477
+Dr. G. S. Gope,Pediatrician,"Mantribari Road, Agartala",4.7,agartala,True,23.81338465501699,91.28289601548231
+Dr. Ganajit Debbarma,Psychiatrist,"Advisor Chowmuhni, Agartala",4.7,agartala,True,23.815885965214026,91.27862620810103
+Dr. Gautam Mazumder,Dermatologist,"Ker Chowmuhoni, Agartala",4.8,agartala,True,23.836597841668123,91.27189151196237
+Dr. Gopa Sarkar,Pediatrician,Agartala,4.7,agartala,True,23.843183174574516,91.28361785335092
+Dr. Gopinath Barman,Medicine Specialist,Agartala,4.8,agartala,True,23.828386398671984,91.30441454682921
+Dr. Gourab Das,Medicine Specialist,"AGMC & GBP Hospital, Agartala",4.7,agartala,True,23.814041108246077,91.2938927178109
+Dr. Gourav Dasgupta,Medicine Specialist,Agartala,4.8,agartala,True,23.826764771460258,91.3029122218293
+Dr. J. B. Bhowmik,Surgeon,Agartala,4.1,agartala,True,23.851344855209604,91.29142059663805
+Dr. J. C. Das,General Practitioner,"Pragati Rd, Agartala",4.0,agartala,True,23.832664573803964,91.27883799498262
+Dr. J. D. Paul,Medicine Specialist,Agartala,4.4,agartala,True,23.85034313510454,91.28871748852542
+Dr. J. K. Das,Surgeon,Agartala,4.1,agartala,True,23.845931188089377,91.26681623758789
+Dr. J. K. Debbarma,Medicine Specialist,Agartala,4.5,agartala,True,23.811959240877712,91.27827654867475
+Dr. J. L. Bhowmik,Consultant Physician,Agartala,4.1,agartala,True,23.840328872774407,91.28399552599959
+Dr. J. L. Paul,Surgeon,Agartala,4.1,agartala,True,23.838768414761063,91.28999939124783
+Dr. J. M. Bhowmik,Surgeon,Agartala,4.1,agartala,True,23.83297881321635,91.29298822494812
+Dr. J. P. Paul,Surgeon,"GBP Hospital, Agartala",4.1,agartala,True,23.8221730075981,91.28539952760988
+Dr. J. R. Bhowmik,Surgeon,Agartala,4.1,agartala,True,23.83713847194319,91.2844863919722
+Dr. J. R. Das,Surgeon,Agartala,4.1,agartala,True,23.815962086943834,91.27534805603956
+Dr. J. S. Das,Surgeon,Agartala,4.1,agartala,True,23.82889061002676,91.28572744743637
+Dr. J. S. Paul,Surgeon,Agartala,4.1,agartala,True,23.829648948253165,91.30284723303313
+Dr. J. T. Paul,Surgeon,Agartala,4.1,agartala,True,23.849652637100842,91.29864099040508
+Dr. J.P. Debbarma,Surgeon,Agartala,4.1,agartala,True,23.846534117615125,91.27358765584792
+Dr. Jayanta Das,General Practitioner,Agartala,4.4,agartala,True,23.82203556203004,91.270191821469
+Dr. Jayanta K. Das,Dental Surgeon,"Aesthetica, Agartala",5.0,agartala,True,23.83152344452201,91.2874180803966
+Dr. Jayanta Ray,Gynecologist,"Haradhan Sangha, Agartala",3.9,agartala,True,23.818646075221203,91.29211763423064
+Dr. Joydeep Chakraborty,Infertility Specialist,Agartala,4.9,agartala,True,23.84800511357379,91.28020753021639
+Dr. K. S. Deb,General Surgeon,Agartala,4.6,agartala,True,23.84632074279347,91.29953693858147
+Dr. K.K. Das,General Practitioner,"Office Lane, Agartala",5.0,agartala,True,23.823437791657945,91.29684552550162
+Dr. Kalyan Debbarma,Medicine Specialist,"Kunjaban, Agartala",4.2,agartala,True,23.83705797979464,91.29371182682229
+Dr. Kanak Choudhuri,Medicine Specialist,"Bordowali, Agartala",4.4,agartala,True,23.835858808457527,91.27578562663989
+Dr. Kaushik Datta,General & Laparoscopic Surgeon,"Mathchowmuhani, Opp. SBI Bank",5.0,agartala,True,23.817613570741983,91.27476519730907
+Dr. Kishore Kumar Das,General Practitioner,"Office Ln, Agartala",5.0,agartala,True,23.842000432003005,91.26777701550907
+Dr. M. D. Das,Gynecologist,Agartala,4.2,agartala,True,23.833075161204782,91.27659370176313
+Dr. M. J. Paul,Gynecologist,Agartala,4.2,agartala,True,23.84264505914522,91.28580545376875
+Dr. M. K. Bhowmik,Gynecologist,Agartala,4.2,agartala,True,23.832714146887806,91.30078950778498
+Dr. M. K. Debbarma,Gynecologist,Agartala,4.2,agartala,True,23.811522875845117,91.26971312916739
+Dr. M. K. Paul,Eye Surgeon,Agartala,4.4,agartala,True,23.824466242280185,91.28337764043991
+Dr. M. L. Bhowmik,Dermatologist,Agartala,4.4,agartala,True,23.812279069695432,91.29199061522951
+Dr. M. L. Das,Gynecologist,Agartala,4.2,agartala,True,23.848663944650582,91.27457740946959
+Dr. M. N. Das,Gynecologist,Agartala,4.2,agartala,True,23.846648875112926,91.29465417001963
+Dr. M. P. Bhowmik,Gynecologist,Agartala,4.2,agartala,True,23.844766621174447,91.28657508676042
+Dr. M. P. Das,Medicine Specialist,Agartala,4.4,agartala,True,23.823800565016104,91.27655937758314
+Dr. M. R. Bhowmik,Gynecologist,Agartala,4.2,agartala,True,23.813817006659765,91.29304232044447
+Dr. M. R. Debbarma,Medicine Specialist,Agartala,4.4,agartala,True,23.84662038396816,91.26702179272552
+Dr. M. R. Majumder,Dermatologist,Agartala,4.6,agartala,True,23.84937797781192,91.29683857906474
+Dr. M. R. Paul,General Physician,Agartala,4.1,agartala,True,23.814926138082715,91.29760184754296
+Dr. M. S. Bhowmik,Gynecologist,Agartala,4.2,agartala,True,23.830939618532664,91.27106349186253
+Dr. M. S. Das,Eye Specialist,"Akhaura Road, Agartala",4.6,agartala,True,23.814268500738734,91.2838058477577
+Dr. M.L. Saha,Gynecologist,Agartala,4.5,agartala,True,23.841924086610288,91.27383546726826
+Dr. Malaya Reang,Medicine Specialist,"GBP Hospital, Agartala",4.3,agartala,True,23.842133377172278,91.30511864169118
+Dr. Mampi Das,Obs & Gynae,"AGMC, Agartala",4.7,agartala,True,23.81663565857999,91.28751831001775
+Dr. Mamta Singh,Gynecologist,"ILS Hospitals, Agartala",4.8,agartala,True,23.830511295123948,91.26880873540563
+Dr. Manas Gope,General Practitioner,"Dhaleswar, Agartala",4.4,agartala,True,23.833492143739797,91.2767679311864
+Dr. Manas Majumder,Gastroenterologist,Agartala,4.7,agartala,True,23.8221022651576,91.30073345389407
+Dr. Manidipa Das,Gynecologist,Agartala,4.3,agartala,True,23.84639732164341,91.28505847301881
+Dr. Manodip Mandal,Medicine Specialist,"AGMC & GBP Hospital, Agartala",4.6,agartala,True,23.828425517608032,91.2988566640689
+Dr. Mehebur Rahaman,Infertility Specialist,"Ker Chowmuhani, Agartala",4.8,agartala,True,23.819971928217683,91.29350310930346
+Dr. Mishuk Das,Community Medicine Specialist,"AGMC, Agartala",4.6,agartala,True,23.833071843551178,91.30631569812266
+Dr. Mousumi Paul,Gynecologist,"Mantribari Road, Agartala",4.5,agartala,True,23.840697242763596,91.29061809273878
+Dr. Mousumi Sarkar,Gynaecologist,"Mantri Bari Road, Agartala",4.7,agartala,True,23.819546042535585,91.30480158433772
+Dr. Mritunjoy Debnath,Homeopath,"Lake Chowmuhani, Agartala",4.8,agartala,True,23.823968651652034,91.30245703703241
+Dr. Nandan Sur,Orthopedist,"ILS Hospitals, Agartala",4.8,agartala,True,23.851305974266435,91.29130609291047
+Dr. Narayan Paul,General Physician,"Hapania, Agartala",4.0,agartala,True,23.837495122305576,91.29557095845104
+Dr. Nilanjan Sastry,Cardiologist,"ILS Hospitals, Agartala",4.8,agartala,True,23.82902400335658,91.28699112659298
+Dr. Niloy Gon Choudhury,Medicine Specialist,"TMC Hospital, Agartala",4.6,agartala,True,23.832203033641424,91.30002276678886
+Dr. Nilratan Majumder,Eye Care,"Akhaura Road, Agartala",4.5,agartala,True,23.816340167834728,91.28871487802444
+Dr. Nirmal Debbarma,Medicine Specialist,"Kunjaban, Agartala",4.2,agartala,True,23.82048789348126,91.30268832412933
+Dr. Nitish Das,Internal Medicine,"Office Lane, Near IGM Hospital",4.9,agartala,True,23.825023422485895,91.29654621768638
+Dr. P Debroy,Neuro Physician,Agartala,4.5,agartala,True,23.835032348738288,91.28578697747292
+Dr. P. Bhowmik,Diabetes Specialist,"Ker Chowmuhani, Agartala",4.5,agartala,True,23.820704589303862,91.2771676619386
+Dr. P. C. Bhowmik,General Physician,Agartala,4.3,agartala,True,23.82030869537806,91.27668958950039
+Dr. P. D. Bhowmik,General Physician,Agartala,4.3,agartala,True,23.81433972344036,91.29230645747104
+Dr. P. K. Bhowmik,General Physician,Agartala,4.3,agartala,True,23.836744118290802,91.29743254737188
+Dr. P. K. Debbarma,Physician,Agartala,4.2,agartala,True,23.820657671352446,91.28765199251312
+Dr. P. K. Mallik,Medicine Doctor,Agartala,4.3,agartala,True,23.847716800520242,91.29186993747928
+Dr. P. K. Paul,Gynecologist,Agartala,4.2,agartala,True,23.845885416010148,91.2777838978767
+Dr. P. K. Singh,General Practitioner,"Office Lane, Agartala",4.5,agartala,True,23.814334293995543,91.26989933415459
+Dr. P. L. Das,General Physician,Agartala,4.3,agartala,True,23.82102018537476,91.27822912603453
+Dr. P. L. Paul,Gynecologist,Agartala,4.2,agartala,True,23.83825911113185,91.27766860428329
+Dr. P. R. Das,General Physician,Agartala,4.3,agartala,True,23.820069472294815,91.27958838273675
+Dr. P. R. Paul,General Physician,Agartala,4.3,agartala,True,23.816792473949,91.28840608890074
+Dr. P. S. Das,General Physician,Agartala,4.3,agartala,True,23.848920569623225,91.27233496246065
+Dr. P. S. Paul,General Physician,Agartala,4.3,agartala,True,23.834341723733008,91.27605045918912
+Dr. P. S. Roy,Pediatrician,Agartala,4.4,agartala,True,23.83040684105247,91.29455799249196
+Dr. P.K. Bhowmik,Internal Med,Agartala,4.7,agartala,True,23.84288477697163,91.29505676566778
+Dr. P.K. Datta,Medicine Doctor,Agartala,4.5,agartala,True,23.843799879910666,91.26936915402855
+Dr. P.R. Debbarma,Child Care,Agartala,4.5,agartala,True,23.819116396574472,91.28310397478667
+Dr. Pampa Debbarma,Obstetrics & Gynecology,Agartala,4.8,agartala,True,23.81537723256915,91.28850444562016
+Dr. Papiya Paul,Consultant Gynaecologist,Agartala,4.8,agartala,True,23.828742047296252,91.28343096936412
+Dr. Partha Pratim Deb,Cardiologist,"ILS Hospitals, Agartala",4.8,agartala,True,23.828443144920794,91.27507337558058
+Dr. Partha Pratim Ray,General Surgeon,Agartala,4.5,agartala,True,23.830180986721466,91.28360574071094
+Dr. Phani Sarkar,Ophthalmologist,Agartala,4.6,agartala,True,23.84066303397839,91.30299353913361
+Dr. Pinak Prasad Debbarma,General Physician,"Krishna Nagar, Agartala",4.7,agartala,True,23.83843458189173,91.29016317656817
+Dr. Pradip Bhowmik,Internal Medicine Expert,"Ker Chowmuhani, Agartala",4.5,agartala,True,23.850866608454638,91.29462091945992
+Dr. Pradip Majumder,Ayurvedic Doctor,"Math Chowmuhani, Agartala",4.7,agartala,True,23.815436714846076,91.30106928129216
+Dr. Prasenjit Das,General Medicine Specialist,Agartala,4.8,agartala,True,23.82760485128409,91.29742378304472
+Dr. Prasenjit Ray,Medicine Specialist,"Office Lane, Agartala",4.7,agartala,True,23.825072104215796,91.28201524115711
+Dr. Priyabrata Sinha,ENT Specialist,"Colonel Chowmuhani, Agartala",4.2,agartala,True,23.84596690145411,91.26703584334336
+Dr. Priyanka Das Majumder,Dermatologist,"Colonel Chowmuhani, Agartala",4.8,agartala,True,23.82144625335681,91.28087035210687
+Dr. Priyanka Das,Dermatologist,"Divine Touch Clinic, Agartala",4.8,agartala,True,23.81910835633763,91.29693900500237
+Dr. R. A. Paul,Pediatrician,Agartala,4.2,agartala,True,23.829444541913325,91.30093791802277
+Dr. R. D. Bhowmik,Pediatrician,Agartala,4.2,agartala,True,23.828375265593376,91.3049372135388
+Dr. R. D. Das,Pediatrician,Agartala,4.2,agartala,True,23.822641805786677,91.2835608513052
+Dr. R. Debnath,Dental Surgeon,Agartala,4.9,agartala,True,23.82149225791528,91.29670062675912
+Dr. R. E. Das,Pediatrician,Agartala,4.2,agartala,True,23.84843062397104,91.28864529238935
+Dr. R. K. Bhowmik,Dentist,Agartala,4.8,agartala,True,23.829225229802137,91.29093010355766
+Dr. R. K. Das,Surgeon,Agartala,4.2,agartala,True,23.84595396419047,91.27562154777296
+Dr. R. L. Bhowmik,Pediatrician,Agartala,4.2,agartala,True,23.833513012497992,91.27557686538486
+Dr. R. L. Das,Pediatrician,Agartala,4.3,agartala,True,23.813523533180994,91.28423343904187
+Dr. R. P. Paul,Pediatrician,Agartala,4.2,agartala,True,23.851471298736506,91.26796099279787
+Dr. R. R. Bhowmik,Pediatrician,Agartala,4.2,agartala,True,23.844941103403198,91.28024518174793
+Dr. R. S. Bhowmik,Pediatrician,Agartala,4.2,agartala,True,23.850259850291387,91.29396567540114
+Dr. R. S. Paul,General Physician,Agartala,4.2,agartala,True,23.848554679320323,91.2829726667655
+Dr. R.K. Majumder,Integrated Medicine,"LN Bari Road, Agartala",5.0,agartala,True,23.84544782937657,91.27340178924814
+Dr. Rabisankar Ray,General Practitioner,"R7RG+CPC, Agartala",5.0,agartala,True,23.818152444424154,91.28549560596929
+Dr. Radha Debbarma,Doctor,Agartala,4.1,agartala,True,23.830925645018027,91.27190511189124
+Dr. Rahul Debbarma,Medicine Doctor,"Ramnagar, Agartala",4.3,agartala,True,23.820049891967965,91.29169027843896
+Dr. Rajat Sanyal,Cardiologist,"Ramnagar, Agartala",4.9,agartala,True,23.827541611701978,91.2678786580762
+Dr. Rajesh K. Debbarma,Medicine Specialist,Agartala,4.6,agartala,True,23.813845415998884,91.28256081025359
+Dr. Rakesh Bhattacharjee,Critical Medicine Specialist,Agartala,4.7,agartala,True,23.826658924759077,91.289375679321
+Dr. Rakesh Chakraborty,Eye Specialist,"Tripura Medical College, Agartala",4.8,agartala,True,23.850912353751188,91.26788408185361
+Dr. Ramkrishna Paul,Eye Surgeon,Agartala,4.7,agartala,True,23.822108122326885,91.29250998592038
+Dr. Ranjan Bhowmik,Diabetes Doctor,"Ram Nagar Rd, Agartala",3.0,agartala,True,23.84286282407794,91.27222797948922
+Dr. Ranjit Kr Das,Chest Medicine,"Radhanagar, Agartala",4.6,agartala,True,23.829700334693563,91.28526793776206
+Dr. Ratan Mani Debbarma,Pediatrician,"Abhoynagar, Agartala",4.6,agartala,True,23.828420299439603,91.26881138533955
+Dr. Rekha Debbarma,General Physician,Agartala,4.1,agartala,True,23.849792705634385,91.28196415456752
+Dr. Rita Paul,Gynecologist,"IGM Hospital, Agartala",4.5,agartala,True,23.851316907579708,91.27526641136846
+Dr. Riya Paul,Eye Specialist,Agartala,4.7,agartala,True,23.833730732936225,91.27987383219525
+Dr. Rupak Das,Physiotherapist,Agartala,4.8,agartala,True,23.84023633101185,91.29724918831576
+Dr. Rupesh Kumar Singh,General Physician,"ILS Hospitals, Agartala",4.8,agartala,True,23.81769187301096,91.28196504862257
+Dr. S. B. Bhowmik,Physician,Agartala,4.1,agartala,True,23.82336831301978,91.29688039294219
+Dr. S. B. Das,General Physician,Agartala,4.3,agartala,True,23.850248374598763,91.30007697140621
+Dr. S. B. Paul,Physician,Agartala,4.3,agartala,True,23.83466721163265,91.2768908612713
+Dr. S. C. Bhowmik,Physician,Agartala,4.2,agartala,True,23.83318780805497,91.27007624931046
+Dr. S. D. Das,Pediatrician,Agartala,4.4,agartala,True,23.84141902241516,91.26757533148199
+Dr. S. Debnath,Ophthalmologist,"Vinayaka Eye Care, Agartala",4.9,agartala,True,23.8137866109163,91.28837676191691
+Dr. S. G. Bhowmik,Physician,Agartala,4.3,agartala,True,23.834867103778357,91.30679631314037
+Dr. S. J. Das,General Physician,Agartala,4.3,agartala,True,23.831614015316777,91.28079841374881
+Dr. S. K. Chakma,Homeopath,"Lake Chowmuhani, Agartala",4.6,agartala,True,23.84560879568193,91.29280576373
+Dr. S. K. Das,Pediatrician,Agartala,4.2,agartala,True,23.817797309117577,91.29804932198444
+Dr. S. K. Datta,Medicine Specialist,Agartala,4.5,agartala,True,23.849931156130978,91.29287018620975
+Dr. S. K. Paul,General Practitioner,"Office Lane, Agartala",4.5,agartala,True,23.814704458609622,91.29696932816238
+Dr. S. K. Roy,Surgeon,Agartala,4.1,agartala,True,23.818932998439227,91.30478446930864
+Dr. S. L. Bhowmik,Gynecologist,Agartala,4.3,agartala,True,23.835301404258,91.2747744272945
+Dr. S. L. Paul,Physician,Agartala,4.3,agartala,True,23.838508502144162,91.26761520069282
+Dr. S. M. Das,Physician,Agartala,4.3,agartala,True,23.820908155800037,91.2728952938314
+Dr. S. P. Bhowmik,Physician,Agartala,4.3,agartala,True,23.816295464557882,91.27184883899497
+Dr. S. R. Bhowmik,Physician,Agartala,4.3,agartala,True,23.847111492565176,91.2935783537848
+Dr. S. R. Debbarma,Surgeon,"GBP Hospital, Agartala",4.1,agartala,True,23.821348613911542,91.2893587832772
+Dr. S. R. Majumder,Child Specialist,"Advisor Chowmuhani, Agartala",4.5,agartala,True,23.835280766141334,91.27551858163626
+Dr. S. R. Paul,Physician,Agartala,4.3,agartala,True,23.83627526041328,91.29477859884985
+Dr. S. S. Choudhury,Gynecologist,Agartala,4.2,agartala,True,23.828268996613435,91.29747592393424
+Dr. S. S. Das,Physician,Agartala,4.3,agartala,True,23.834846891571647,91.27351156573471
+Dr. S. S. Paul,Pediatrician,Agartala,4.3,agartala,True,23.83241130862128,91.29108989975563
+Dr. S. Sarkar,ENT Doctor,Agartala,4.4,agartala,True,23.848888250309454,91.29671702607821
+Dr. S.C. Das,Child Doctor,Agartala,4.2,agartala,True,23.81967036797694,91.27138131485516
+Dr. S.K. Debbarma,General Physician,"Old Kalibari Rd, Agartala",4.2,agartala,True,23.840147672031573,91.29957204697244
+Dr. Samyajyoti Das,Cardiologist,"Heart Care Clinic, Agartala",5.0,agartala,True,23.82104743810463,91.30538883092136
+Dr. Sangita Choudhury,Medicine Specialist,Agartala,4.7,agartala,True,23.82733143387165,91.2711239499863
+Dr. Sangita Choudury,Medicine Specialist,Agartala,4.7,agartala,True,23.838367608918396,91.26782713701989
+Dr. Sangita Das,Pathologist,"Arogya Diagnostic, Agartala",4.5,agartala,True,23.82349988319195,91.27927828977579
+Dr. Sanhita Roy,General Physician,"New Gangail Road, Agartala",4.9,agartala,True,23.82414708785087,91.29389389147401
+Dr. Sanjib Debnath,Neuro Physician,"Kunjaban, Agartala",4.8,agartala,True,23.841574579696573,91.30512691352824
+Dr. Sanjit Kumar Das,Dermatologist,Agartala,4.5,agartala,True,23.814401724579724,91.28266617766066
+Dr. Sanjoy Nath,Urologist,Agartala,4.7,agartala,True,23.829831420904743,91.29540058820197
+Dr. Santanu Ghosh,Psychiatrist,"Healthy Planet Polyclinic, Agartala",5.0,agartala,True,23.851438177634176,91.26983985911372
+Dr. Saptarshi Das,MD Medicine,Agartala,4.7,agartala,True,23.851343857914202,91.29442457663733
+Dr. Sarmistha Chakraborty,Gynecologist,Agartala,4.4,agartala,True,23.814430428843984,91.29188969582404
+Dr. Saumen Choudhuri,General Practitioner,Harish Thakur Rd,4.0,agartala,True,23.82002617249068,91.27087605221784
+Dr. Sayani Nandi,Homeopath,"Durga Chowmohany, Agartala",5.0,agartala,True,23.822108016590015,91.29769923539804
+Dr. Shanti K Debbarma,Gynaecology,Agartala,4.2,agartala,True,23.848830375119746,91.30081172956355
+Dr. Sharmistha Roy,Dermatologist,"Buddha Mandir, Agartala",4.9,agartala,True,23.846734566947458,91.29081646459268
+Dr. Snehangshu Das,Consultant Gynaecologist,Agartala,4.5,agartala,True,23.84667080969938,91.27164220260269
+Dr. Soma Rani Das,Gynecologist,"Netaji Chowmuhani, Agartala",4.7,agartala,True,23.826281083549553,91.30615377406059
+Dr. Soma Saha,Physician & Cardiologist,Agartala,4.8,agartala,True,23.817809873294287,91.29810541385444
+Dr. Subham Debbarma,Internal Medicine,Agartala,4.9,agartala,True,23.844849798185592,91.28068815061233
+Dr. Subhasis Deb,Dermatologist,"Banamalipur, Agartala",4.7,agartala,True,23.839641597003492,91.28393512052939
+Dr. Subhraneelay Das,Consultant Surgeon,Agartala,5.0,agartala,True,23.835967110629035,91.28162283504872
+Dr. Subrata Deb,Gastroenterologist,Agartala,4.6,agartala,True,23.85098932254526,91.28703843158708
+Dr. Subrata Gorai,Homeopath,"Bijoy Kumar Girls School, Agartala",4.7,agartala,True,23.837659052708428,91.28044924699445
+Dr. Subrata Saha,Cardiologist,"ILS Hospitals, Agartala",4.8,agartala,True,23.811812924286084,91.30078302507998
+Dr. Sudip Gope,Pediatrician,Agartala,4.7,agartala,True,23.844184165404616,91.2996932367236
+Dr. Sujit Chakma,General Surgeon,Agartala,4.7,agartala,True,23.823475150087997,91.27102155482577
+Dr. Sujit Debbarma,Dermatologist,"Rathore Bhawan, Agartala",4.7,agartala,True,23.83803554859864,91.30523150268859
+Dr. Sujit Kumar Das,Orthopedic Specialist,Agartala,4.6,agartala,True,23.849057200157084,91.29222340424406
+Dr. Sukanta Jamatia,Gynae Doctor,"Haradhan Sangha Rd, Agartala",5.0,agartala,True,23.816871644575734,91.29994829244009
+Dr. Sukesh Debbarma,ENT Specialist,"GBP Hospital, Agartala",4.7,agartala,True,23.81611714681676,91.29509234574824
+Dr. Sumit Deb,Orthopedic Surgeon,Agartala,4.6,agartala,True,23.815781439108374,91.2842194858003
+Dr. Sumit Sukla Das,Gynecologist,"RMS Chowmohani, Agartala",4.6,agartala,True,23.83362894563539,91.29615181216053
+Dr. Suparna Sutradhar,Gynae,Agartala,4.6,agartala,True,23.82239392849259,91.30541894924953
+Dr. Suravi Debbarma,General Practitioner,"407, Pragati Rd",3.8,agartala,True,23.83569319308121,91.2776032958555
+Dr. Susanta Roy,Diabetes Care Specialist,Agartala,4.7,agartala,True,23.84020448748555,91.29912796875227
+Dr. Swapan Bhowmik,Physician,"Ronaldsay Rd, Agartala",4.1,agartala,True,23.819643892493097,91.28832691625793
+Dr. Swapan Debnath,ENT Specialist,Agartala,4.4,agartala,True,23.836869518355403,91.28613990015533
+Dr. Swarup Majumder,Anorectal Surgeon,"Colonel Mahim Thakur Sarani, Agartala",5.0,agartala,True,23.822059356065214,91.28422297972016
+Dr. Swastika Debbarma,Dermatologist,"Buddha Mandir, Agartala",5.0,agartala,True,23.831041274085973,91.2960410485722
+Dr. T. R. Das,Pediatrician,Agartala,4.3,agartala,True,23.84771345964317,91.27753582152197
+Dr. T.K. Ghosh,Surgeon,Agartala,4.3,agartala,True,23.845344148531794,91.30086852640078
+Dr. Tanmoy Datta,Neurologist,Agartala,4.9,agartala,True,23.81519193870851,91.30002924075562
+Dr. Tapas Kr. Das,Medicine Doctor,"Dhaleswar, Agartala",4.5,agartala,True,23.828443030902548,91.27026651592223
+Dr. Tapas Paul,General Surgeon,"GBP Hospital Road, Agartala",4.8,agartala,True,23.822567208958887,91.3020652473601
+Dr. Tarun Guha,Consultant Surgeon,"Lake Chowmuhani, Agartala",4.0,agartala,True,23.81164182756351,91.27655453756763
+Dr. Tasmita Bhaumik,General Practitioner,Agartala,4.4,agartala,True,23.842344768920782,91.28538833866413
+Dr. Udayan Majumder,Neuro Psychiatrist,"Kunjaban, Agartala",4.9,agartala,True,23.836984535092054,91.29121326816922
+Dr. Uttam Kumar Das,Urologist,"ILS Hospitals, Agartala",4.8,agartala,True,23.821978210497374,91.28195957216514
+Dr. Vinayaka Eye Care,Ophthalmologist,"Ronaldsay Road, Agartala",4.9,agartala,True,23.841149236333916,91.2679479999108
